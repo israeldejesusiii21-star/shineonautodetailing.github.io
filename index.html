@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shine On Detailing · Car detailing, paint correction and ceramic coating</title>
+<meta name="description" content="Hand car detailing, paint correction and ceramic coating in a private studio. Pick a package and book your detail online.">
+<meta name="theme-color" content="#000000">
+<meta property="og:title" content="Shine On Detailing">
+<meta property="og:description" content="Hand car detailing, paint correction and ceramic coating in a private studio.">
+<meta property="og:image" content="assets/car-clean.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,200..800&display=swap">
+<link rel="stylesheet" href="style.css?v7">
+<link rel="icon" href="assets/favicon.svg">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="nav">
+  <a class="brand" href="index.html" translate="no">
+    <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c3.6 4.6 6.5 8.2 6.5 12a6.5 6.5 0 0 1-13 0c0-3.8 2.9-7.4 6.5-12Z" fill="none" stroke="#f4f4f1" stroke-width="1.4"/><path d="M9.3 15a2.9 2.9 0 0 0 2.7 2.6" stroke="#f4f4f1" stroke-width="1.6" fill="none" stroke-linecap="round"/></svg>
+    Shine On
+  </a>
+  <nav aria-label="Main">
+    <a href="#services">Services</a>
+    <a href="#packages">Packages</a>
+    <a class="nav-book" href="book.html">Book now</a>
+  </nav>
+</header>
+
+<main id="main">
+<section class="film" id="film" aria-label="Introduction">
+  <div class="stage">
+    <img class="poster" src="assets/film-poster.jpg?v7" alt="" width="1920" height="1080" fetchpriority="high">
+    <video id="filmVideo" muted playsinline preload="auto" poster="assets/film-poster.jpg?v7" aria-hidden="true" tabindex="-1"></video>
+    <div class="shade"></div>
+    <div class="chapters">
+      <article class="ch on" data-at="0">
+        <h1>Car detailing, done like it matters.</h1>
+        <p class="lede">Hand washing, paint correction and ceramic coating in a private studio. Every car is done by hand, never through a tunnel. Packages from $95.</p>
+      </article>
+      <article class="ch" data-at="0.26">
+        <h2>Light finds every flaw.</h2>
+        <p class="lede">We polish until it doesn't. Swirls, haze and wash marring come out under inspection lighting.</p>
+      </article>
+      <article class="ch" data-at="0.52">
+        <h2>Gloss you can see into.</h2>
+        <p class="lede">A multi-year ceramic coating locks the finish in and sheds water, grime and road film.</p>
+      </article>
+      <article class="ch" data-at="0.78">
+        <h2>Down to the last spoke.</h2>
+        <p class="lede">Wheels, barrels and calipers decontaminated and protected. Nothing gets skipped.</p>
+        <a class="ch-cta" href="book.html">Book a detail</a>
+      </article>
+    </div>
+    <div class="meter" aria-hidden="true"><i id="filmBar"></i></div>
+    <p class="cue" id="cue" aria-hidden="true">Scroll</p>
+  </div>
+</section>
+
+<section class="sec g-studio" id="before-after"><div class="wrap">
+  <div class="head">
+    <h2>Drag across the car to wash it.</h2>
+    <p>Same car, same studio, same afternoon. This is the difference one full detail makes.</p>
+  </div>
+  <div class="wash" id="wash">
+    <img src="assets/car-clean.jpg" alt="Gunmetal coupe after a full detail, glossy and spotless" width="1800" height="1016" loading="lazy">
+    <img id="washFallback" src="assets/car-dirty.jpg" alt="" aria-hidden="true" width="1800" height="1016" loading="lazy">
+    <canvas id="washCanvas" role="img" aria-label="Dusty coupe. Drag across it to wash it clean, or use the Wash it for me button."></canvas>
+    <span class="wash-hint" id="washHint">Drag across the car</span>
+    <span class="wash-tag" id="washTag">Spotless</span>
+  </div>
+  <div class="wash-bar">
+    <div class="wash-meter">Dust removed <div><i id="washFill"></i></div><b id="washPct" aria-live="polite">0%</b></div>
+    <button type="button" class="txtbtn" id="washAuto">Wash it for me</button>
+    <button type="button" class="txtbtn dim" id="washReset">Make it dirty again</button>
+  </div>
+</div>
+</section>
+
+<section class="sec g-paper" id="services"><div class="wrap">
+  <div class="head">
+    <h2>What a detail covers</h2>
+    <p>Every detail starts with a full decontamination wash. What happens next depends on what your car needs.</p>
+  </div>
+  <div class="svc">
+    <div class="svc-row">
+      <div class="svc-img"><img src="assets/polish.jpg" alt="Detailer machine polishing a gray fender" width="1100" height="825" loading="lazy"></div>
+      <div class="svc-txt"><p class="svc-name">Paint correction</p><h3>Machine polishing that brings the depth back</h3><p>Polishing in stages removes the fine scratches that dull paint, until reflections look sharp edge to edge.</p><ul><li>Paint depth measured before we start</li><li>One-step or multi-step correction</li><li>Checked under inspection lighting</li></ul></div>
+    </div>
+    <div class="svc-row">
+      <div class="svc-img"><img src="assets/beading.jpg" alt="Water beading on ceramic coated paint" width="1100" height="825" loading="lazy"></div>
+      <div class="svc-txt"><p class="svc-name">Ceramic coating</p><h3>Protection you can see on the paint</h3><p>A hard, glossy layer bonded to the clear coat. Water beads and sheets away, and every wash after takes half the time.</p><ul><li>Paint, wheels and glass</li><li>Multi-year durability</li><li>Applied after correction, never over swirls</li></ul></div>
+    </div>
+    <div class="svc-row">
+      <div class="svc-img"><img src="assets/interior.jpg" alt="Clean black leather interior of a coupe" width="1100" height="825" loading="lazy"></div>
+      <div class="svc-txt"><p class="svc-name">Interior</p><h3>A cabin that feels new again</h3><p>Steam, extraction and leather care for every surface you touch, plus the ones you don't.</p><ul><li>Leather cleaned and conditioned</li><li>Carpets and mats extracted</li><li>Vents, seams and glass</li></ul></div>
+    </div>
+    <div class="svc-row">
+      <div class="svc-img"><img src="assets/wheel.jpg" alt="Glossy black wheel with red brake caliper" width="1100" height="825" loading="lazy"></div>
+      <div class="svc-txt"><p class="svc-name">Wheels and tires</p><h3>The part everyone looks at first</h3><p>Brake dust and iron fallout dissolved, barrels cleaned by hand, tires dressed to a satin finish that doesn't sling.</p><ul><li>Faces, barrels and calipers</li><li>Iron decontamination</li><li>Optional wheel coating</li></ul></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<section class="sec g-lights" id="packages"><div class="wrap">
+  <div class="head">
+    <h2>Detailing packages</h2>
+    <p>Prices are for a coupe or sedan. SUVs and trucks are priced on the booking page.</p>
+  </div>
+  <div class="packs" id="packs"></div>
+</div>
+</section>
+
+<section class="close" aria-label="Book">
+  <img src="assets/film-end.jpg" alt="" width="1920" height="1080" loading="lazy">
+  <div>
+    <h2>Your car, at its best.</h2>
+    <a class="big-cta" href="book.html">Book a detail</a>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap foot-in">
+  <span>© <span id="yr">2026</span> <span translate="no">Shine On Detailing</span></span>
+  <a href="book.html">Book a detail</a>
+</div></footer>
+
+<script src="data.js?v7"></script>
+<script src="main.js?v7"></script>
+</body>
+</html>
